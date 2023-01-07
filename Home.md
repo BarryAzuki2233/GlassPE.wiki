@@ -1,4 +1,5 @@
-Welcome to the GlassPE wiki!
+GlassPe介紹
+
 Glass PE 是一个稳定、简约、纯净的WinPE，支持WIFI、办公、远程、上网、Legacy启动、UEFI启动、USB设备弹出、搜索功能、U盘启动、本地硬盘启动、内置Edge浏览器和主流机器的无线网卡、声卡驱动、 Glass PE已更新至V1.6.1正式版，采用Win10 20H2内核，欢迎下载体验！
 
 Glass PE 内置了绝大多数机器的WIFI,声卡驱动，和WPS2016去广告激活版，QQ，微信，用来应对紧急情况。
