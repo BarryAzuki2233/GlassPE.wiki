@@ -22,6 +22,9 @@ Glass PE做到了超精简，PE本体文件只有300多MB,在只有2GB内存的�
 资源占用 (全部软件载入情况下，占用1.3-2GB)
 ![image](https://user-images.githubusercontent.com/113709578/211125950-e1ec515b-0ab3-4ebe-a1c2-e518edea30d3.png)
 更多功能请自行探索
+
 [[友情链接]HotPE官网](https://www.hotpe.top/)
+
 [加作者QQ提供宝贵意见](https://qm.qq.com/cgi-bin/qm/qr?k=MSb9PUWzUPOUi9j-C58-fMKkNDXNBqGd&noverify=0&personal_qrcode_source=4)
+
 [进入作者BiliBili首页](https://space.bilibili.com/479032028)
