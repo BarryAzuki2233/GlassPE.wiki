@@ -24,8 +24,8 @@ Glass PE は超簡素化されています.PE 本体ファイルはわずか 300
 ![image](https://user-images.githubusercontent.com/113709578/211125950-e1ec515b-0ab3-4ebe-a1c2-e518edea30d3.png)
 より多くの機能については、自分で調べてください
 
-【【フレンドリーリンク】HotPE公式サイト】(https://www.hotpe.top/)
+[[フレンドリーリンク]HotPE公式サイト](https://www.hotpe.top/)
 
-[貴重なアドバイスを提供する著者 QQ を追加] (https://qm.qq.com/cgi-bin/qm/qr?k=MSb9PUWzUPOUi9j-C58-fMKkNDXNBqGd&noverify=0&personal_qrcode_source=4)
+[貴重なアドバイスを提供する著者 QQ を追加](https://qm.qq.com/cgi-bin/qm/qr?k=MSb9PUWzUPOUi9j-C58-fMKkNDXNBqGd&noverify=0&personal_qrcode_source=4)
 
-【作者のビリビリホームページに入る】（https://space.bilibili.com/479032028）
+[作者のビリビリホームページに入る]（https://space.bilibili.com/479032028）
